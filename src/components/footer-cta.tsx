@@ -52,6 +52,12 @@ export function FooterCTA() {
           <div className="flex items-center gap-6">
             <span>Web Apps &amp; Google Sheet Dashboards</span>
             <a
+              href="/terms"
+              className="hover:text-accent transition-colors font-medium"
+            >
+              Terms &amp; Conditions
+            </a>
+            <a
               href="https://github.com/AK-Lmn"
               target="_blank"
               rel="noopener noreferrer"

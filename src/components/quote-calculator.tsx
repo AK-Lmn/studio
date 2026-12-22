@@ -463,6 +463,18 @@ export default function QuoteCalculator({
             <ArrowRight size={16} />
           </button>
         </div>
+
+        <p className="mt-6 text-xs text-ink-3 font-sans">
+          Estimates cover the agreed scope only. Extra requests are quoted
+          separately. See our{" "}
+          <a
+            href="/terms"
+            className="text-accent font-medium hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
+          >
+            Terms &amp; Conditions
+          </a>
+          .
+        </p>
       </div>
     </section>
   );
