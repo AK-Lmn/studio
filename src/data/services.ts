@@ -62,6 +62,8 @@ export const websiteAddons: ServiceItem[] = [
   { name: "Additional 5 Product Listings", price: "₱300", numericPrice: 300 },
   { name: "Basic Logo Design", price: "₱350", numericPrice: 350 },
   { name: "Contact / Email Inquiry Form", price: "₱300", numericPrice: 300 },
+  { name: "Database Setup", price: "₱500", numericPrice: 500 },
+  { name: "Real-time Notifications + PWA Installable", price: "₱500", numericPrice: 500 },
   { name: "Additional Design Revision Round", price: "₱300", numericPrice: 300 },
   { name: "Advanced Features / Integrations", price: "Custom Quote" },
 ];
